@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+psycopg2-binary
+redis
+aioredis
+pydantic
+python-jose
+passlib[bcrypt]
+pytest
+httpx
+locust
+prometheus-client
+python-dotenv
+jose
+jwt

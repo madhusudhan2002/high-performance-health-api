@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: high-performance-api
+
+spec:
+  replicas: 3
+
+  selector:
+    matchLabels:
+      app: high-performance-api
+
+  template:
+    metadata:
+      labels:
+        app: high-performance-api
+
+    spec:
+      containers:
+        - name: api
+          image: high-performance-api:latest
+          ports:
+            - containerPort: 8000
